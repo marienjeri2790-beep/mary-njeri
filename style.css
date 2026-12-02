@@ -1,0 +1,14 @@
+/* Professional portfolio styling */
+:root {
+  --accent: #1d4ed8;
+  --accent-light: #3b82f6;
+}
+body { font-family: 'Inter', 'DM Sans', sans-serif; }
+h1,h2,h3,h4,h5,h6 { font-family: 'Inter', 'PT Sans', sans-serif; letter-spacing: -0.02em; }
+a { transition: color .2s ease; }
+section { scroll-margin-top: 80px; }
+.card-h { box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+.card-h:hover { box-shadow: 0 8px 24px rgba(0,0,0,.12); }
+.pf img { filter: saturate(1.05); }
+footer { background: #0f172a; color: #cbd5e1; }
+::selection { background: var(--accent); color: #fff; }
